@@ -16,7 +16,7 @@ Ohjaaja: Anu Muhonen, Helsingin yliopisto, anu.muhonen@helsinki.fi
 
 Tiedekunta: Humanistinen tiedekunta
 
-Koulutusohjelma: Kotimaisten kieli ja kirjallisuus
+Koulutusohjelma: Kotimaisten kielten ja kirjallisuuksien kandiohjelma
 
 Opintosuunta: Suomen kieli ja kulttuuri
 
